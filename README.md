@@ -34,7 +34,7 @@
 
 Дизайн пользовательского интерфейса создан в Figma.
 
-**[Открыть макет в Figma](https://www.figma.com/)**
+**[Открыть макет в Figma]([https://www.figma.com/](https://www.figma.com/design/cRXOUyt2VKyGz7y5QkvBjG/Прототип-сайта-ПД4?node-id=0-1&p=f&t=iJG3AgvYpH1hyX0C-0))**
 
 Основные экраны:
 - Главная страница
@@ -43,4 +43,4 @@
 - ...
   
 **Главная страница:**
-![Главная страница]()
+![Главная страница](main.png)
